@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#divContainer {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url("myImage1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+#divJoin {
+    position: absolute;
+    width: 30rem;
+    min-height: 30rem;
+    border-radius: 1rem;
+    background: linear-gradient(rgba(255, 255, 0, 0.3), rgba(255, 255, 0, 0.3));
+}
+
+#addTasks {
+    margin: .3rem;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: .3rem;
+}
+
+
+#name {
+    width: 14rem;
+}
+
+#btnList {
+    border-radius: .4rem;
+    padding: .1rem;
+    margin-left: .3rem;
+    color: blue;
+    cursor: pointer;
+}
+
+#btnFinish {
+    border-radius: .2rem;
+    margin-left: .4rem;
+    margin-right: .4rem;
+    cursor: pointer;
+}
+
+#btnExc {
+    border-radius: .2rem;
+    cursor: pointer;
+}
+
+#divToDoList {
+    margin-top: 1.6rem;
+    display: flex;
+   
+}
+
+#list {
+    list-style: none;
+
+}
+
+#list li::before {
+    content: "-";
+    margin-right: .4rem;
+    margin-left: .4rem;
+}
+
+li {
+    margin-top: .4rem;
+}
+
+
+
+
+
+
