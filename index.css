@@ -81,6 +81,7 @@ h1 {
 
 li {
     margin-top: .4rem;
+    text-transform: capitalize;
 }
 
 
